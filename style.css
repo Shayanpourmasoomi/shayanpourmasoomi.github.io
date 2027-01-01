@@ -41,6 +41,8 @@ svg text.g{fill:var(--grey)}
 figcaption{margin-top:12px;font-size:15px;line-height:1.5;color:var(--grey);max-width:none}
 
 .cv img{display:block;width:100%;height:auto;border:1px solid var(--line);margin-bottom:18px}
+.portrait{float:right;width:200px;height:auto;margin:4px 0 16px 28px;border:1px solid var(--line)}
+h2{clear:both}
 footer{margin-top:52px;font-size:15px;color:var(--grey)}
 
 @media(max-width:620px){
@@ -48,5 +50,6 @@ footer{margin-top:52px;font-size:15px;color:var(--grey)}
   header{margin-bottom:28px}
   .panels{grid-template-columns:minmax(0,1fr)}
   .row{grid-template-columns:minmax(0,1fr)}
+  .portrait{float:none;display:block;width:160px;margin:0 0 20px}
 }
 @media print{nav,footer{display:none}}
